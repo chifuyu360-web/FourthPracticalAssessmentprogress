@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Get in touch with Thea Kristine Ruiz — send a message for collaborations, questions, or just to say hello." />
+  <title>Contact | Thea Kristine Ruiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav>
+    <div class="nav-logo">Thea.</div>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <button class="theme-toggle" id="theme-toggle">🌙 Dark</button>
+  </nav>
+
+  <main>
+    <header class="hero" style="padding: 3.5rem 2rem;">
+      <div class="hero-badge">✦ Say hello</div>
+      <h1>Let's <span>get in touch</span></h1>
+      <p>Have a project in mind, a question, or just want to connect? Fill out the form below.</p>
+    </header>
+
+    <section class="section">
+      <div class="contact-layout">
+
+        <div class="contact-info">
+          <p class="section-label">Contact info</p>
+          <h2>Reach out</h2>
+          <p style="margin-bottom:1.5rem">I'd love to hear from you. Whether it's a collaboration, feedback, or just a friendly hello — my inbox is open.</p>
+
+          <div class="contact-item">
+            <div class="contact-item-icon">📧</div>
+            <div>
+              <h4>Email</h4>
+              <p>thea.ruiz@example.com</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">📍</div>
+            <div>
+              <h4>Location</h4>
+              <p>Quezon City, Philippines</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">🎓</div>
+            <div>
+              <h4>Program</h4>
+              <p>BSIT – Computer Systems Technology</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">💻</div>
+            <div>
+              <h4>GitHub</h4>
+              <p>github.com/chifuyu360-web</p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="success-banner" id="success-banner">
+            ✅ Message sent! I'll get back to you soon.
+          </div>
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="e.g. Juan Dela Cruz" />
+              <span class="error-msg" id="name-error">Please enter your name.</span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" />
+              <span class="error-msg" id="email-error">Please enter a valid email address.</span>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <select id="subject" name="subject">
+                <option value="">Select a topic...</option>
+                <option value="collaboration">Collaboration</option>
+                <option value="feedback">Feedback</option>
+                <option value="question">General Question</option>
+                <option value="other">Other</option>
+              </select>
+              <span class="error-msg" id="subject-error">Please select a subject.</span>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Write your message here..."></textarea>
+              <span class="error-msg" id="message-error">Please write a message (at least 10 characters).</span>
+            </div>
+            <button type="submit" class="btn-submit">Send Message →</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Thea Kristine Ruiz &mdash; Built with HTML, CSS &amp; JavaScript.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
+# Contact form validation
